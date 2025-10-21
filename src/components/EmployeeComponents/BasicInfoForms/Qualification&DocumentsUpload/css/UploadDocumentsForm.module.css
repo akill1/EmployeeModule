@@ -1,0 +1,137 @@
+/* --- Main Layout --- */
+.formContainer {
+  font-family: 'Segoe UI', sans-serif;
+  overflow-y: auto;
+  height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.section {
+  margin-bottom: 48px;
+  width:100%;
+}
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #82808F;
+  margin: 0 0 16px 0;
+  padding-bottom: 16px;
+  gap: 8px;
+}
+
+/* --- THIS IS THE FIX --- */
+.grid {
+  display: grid;
+  
+  /* This line tells the grid:
+    1. auto-fit: Fit as many columns as you can.
+    2. minmax(181px, 1fr): Each column must be AT LEAST 181px wide,
+       but can stretch (1fr) to fill any extra space.
+  */
+  grid-template-columns: repeat(auto-fit, minmax(181px, 0fr));
+  
+  row-gap: 24px; 
+  column-gap: 24px; /* This is the space between the cards */
+}
+
+/* --- Document Card Styles --- */
+.card {
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  box-shadow: 0px 0px 6.6px 0px #181D3145;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  
+  height: 227px; 
+  /* REMOVED: width: 181px; */
+  /* The grid now controls the width */
+}
+
+.backgroundSvg {
+  position: absolute;
+  top: 80px;
+  right: -20px;
+  z-index: 0;
+  width: 243px;
+  height: 146px;
+}
+.cardHeader {
+  gap: 12px;
+  padding: 14px;
+  z-index: 1;
+  background-color: transparent;
+  box-sizing: border-box;
+}
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0D1B3F;
+  margin: 0;
+}
+.cardBody {
+  flex-grow: 1; 
+  background-color: transparent;
+  z-index: 1;
+}
+.cardFooter {
+  padding: 16px;
+  background-color: transparent;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+.uploadButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+  gap: 8px;
+  width: 94px;
+  padding: 8px 13px;
+  background-color: #3425FF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.uploadButton:hover {
+  background-color: #4338CA;
+}
+.fileInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background-color: #F0FFF4;
+  border: 1px solid #9AE6B4;
+  color: #2F855A;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.fileName {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.removeButton {
+  background: none;
+  border: none;
+  color: #C53030;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}

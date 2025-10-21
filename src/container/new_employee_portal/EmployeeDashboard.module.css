@@ -1,0 +1,40 @@
+.mainContent {
+  flex: 1;
+  padding: 20px;
+  margin: 1rem;
+  background-color: #ffffff;
+  height: calc(100% - 2rem);
+  overflow: hidden;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.contentWrapper {
+  top: 54px;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px;
+  position: relative;
+}
+
+.arrowContainer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrowIcon {
+  width: 28px;
+  height: 28px;
+  margin: 20px;
+}
+
+.cardSection {
+  margin-top: 30px;
+  width: 100%;
+}

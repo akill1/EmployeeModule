@@ -1,0 +1,18 @@
+.employeeCardsGrid {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  padding: 0 20px;
+  justify-items: center;
+}
+
+@media (max-width: 768px) {
+  .employeeCardsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(121px, 1fr));
+    gap: 15px;
+    padding: 0 10px;
+  }
+}
